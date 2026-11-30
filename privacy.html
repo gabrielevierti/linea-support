@@ -5,18 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy · LineaMI</title>
 <meta name="description" content="LineaMI non raccoglie dati personali: niente account, pubblicità, statistiche o tracciamento.">
-<meta name="theme-color" content="#0d1117">
+<meta name="theme-color" content="#0b1129">
 <link rel="icon" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 <script src="app.js"></script>
 </head>
 <body>
-<div class="wrap">
 
-<header class="bar">
-  <a class="path" href="index.html">← LineaMI <span>/</span> privacy</a>
-  <div class="side">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="LineaMI"><img src="icon.png" alt=""><span>LineaMI</span></a>
+    <nav aria-label="Sezioni">
+      <a href="index.html#funzioni"><span lang="it">Funzioni</span><span lang="en">Features</span></a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="index.html#supporto"><span lang="it">Supporto</span><span lang="en">Support</span></a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+    </nav>
     <div class="langs" role="group" aria-label="Lingua / Language">
       <button type="button" data-set="it">IT</button>
       <button type="button" data-set="en">EN</button>
@@ -34,7 +39,7 @@
         <p class="eyebrow">LineaMI</p>
         <h1>Informativa sulla privacy</h1>
         <p class="lead">LineaMI non raccoglie dati personali. Non ci sono account, pubblicità, statistiche né tracciamento, e LineaMI non ha server suoi: le poche richieste in rete vanno direttamente dal tuo dispositivo ai servizi elencati qui sotto.</p>
-        <p class="date">Ultimo aggiornamento: 16 novembre 2026</p>
+        <p class="date">Ultimo aggiornamento: 17 novembre 2026</p>
       </div>
     </section>
 
@@ -51,6 +56,8 @@
         <dd>Serve per mostrarti le fermate vicine e calcolare i percorsi. Durante un viaggio che avvii tu, LineaMI la usa anche con lo schermo spento per guidarti e accorgersi dei ritardi; smette quando il viaggio finisce. L'ultima posizione resta sul dispositivo per i widget. Non viene mai inviata a LineaMI né salvata altrove.</dd>
         <dt>Preferiti, Casa, Lavoro e orari salvati</dt>
         <dd>Restano sul dispositivo e, se iCloud è attivo, si sincronizzano tra i tuoi dispositivi tramite il tuo account iCloud. LineaMI non può leggerli.</dd>
+        <dt>Movimento e fitness</dt>
+        <dd>Solo durante un viaggio guidato. LineaMI chiede all'iPhone se sei su un mezzo che si muove, su un mezzo fermo o se cammini, per capire quando il treno parte e si ferma anche in metro, dove il GPS non arriva. Lo calcola il telefono, e niente viene salvato o inviato.</dd>
         <dt>Calendario</dt>
         <dd>Solo se attivi i suggerimenti dal calendario. LineaMI legge sul dispositivo titolo, ora e luogo dei prossimi appuntamenti per dirti quando uscire. Non salva né invia gli eventi; il luogo di un evento può essere mandato ad Apple per trovarne le coordinate (vedi sotto).</dd>
         <dt>Notifiche e Live Activity</dt>
@@ -67,10 +74,14 @@
         <dd>Per scaricare e aggiornare gli orari. La richiesta non contiene dati personali, oltre a quelli tecnici di ogni connessione internet (come l'indirizzo IP).</dd>
         <dt>Portale Open Data di Regione Lombardia</dt>
         <dd>Per scaricare gli orari dei treni Trenord. Stesse condizioni del punto sopra.</dd>
+        <dt>MobilityDatabase (MobilityData)</dt>
+        <dd>Solo quando i portali qui sopra non rispondono, o non si aprono dal tuo paese: LineaMI scarica da qui una copia identica degli stessi orari. Stesse condizioni del primo punto.</dd>
         <dt>BikeMi (dati aperti in tempo reale)</dt>
         <dd>Per sapere quante bici e posti liberi ci sono nelle stazioni. LineaMI scarica l'elenco di tutte le stazioni e sceglie sul telefono quelle vicine: la tua posizione non viene inviata. Si può disattivare nelle impostazioni.</dd>
         <dt>Ministero delle Infrastrutture e dei Trasporti</dt>
         <dd>Per l'elenco pubblico degli scioperi. Stesse condizioni del punto sopra.</dd>
+        <dt>Apple (Meteo)</dt>
+        <dd>Per sapere se a Milano piove o nevica, così da proporre il percorso con meno strada a piedi. LineaMI chiede ad Apple il meteo del centro di Milano, sempre lo stesso punto: la tua posizione non viene inviata. Si può disattivare nelle impostazioni.</dd>
         <dt>Apple (Mappe e iCloud)</dt>
         <dd>La ricerca di indirizzi, il percorso a piedi sulla mappa, il nome della zona in cui ti trovi e le mappe usano i servizi di Apple: il testo che cerchi e le coordinate necessarie vengono inviati ad Apple, secondo la sua informativa sulla privacy. La sincronizzazione dei preferiti usa iCloud.</dd>
       </dl>
@@ -86,6 +97,7 @@
 
       <h2>Modifiche e domande</h2>
       <p>Se questa informativa cambia, la versione aggiornata sarà su questa pagina con una nuova data. Per qualsiasi domanda scrivi a Gabriele Vierti, sviluppatore di LineaMI: <a href="mailto:gabriele.vierti@gmail.com?subject=LineaMI%20privacy">gabriele.vierti@gmail.com</a>.</p>
+      <p><a href="index.html">← Torna al sito di LineaMI</a></p>
     </section>
   </div>
 
@@ -97,7 +109,7 @@
         <p class="eyebrow">LineaMI</p>
         <h1>Privacy Policy</h1>
         <p class="lead">LineaMI collects no personal data. There is no account, no advertising, no analytics and no tracking, and LineaMI has no servers of its own: the few network requests go straight from your device to the services listed below.</p>
-        <p class="date">Last updated 16 November 2026</p>
+        <p class="date">Last updated 17 November 2026</p>
       </div>
     </section>
 
@@ -114,6 +126,8 @@
         <dd>Used to show nearby stops and plan routes. During a trip you start, LineaMI also uses it with the screen off to guide you and notice delays; it stops when the trip ends. Your last location stays on the device for widgets. It is never sent to LineaMI or stored anywhere else.</dd>
         <dt>Favourites, Home, Work and saved timetables</dt>
         <dd>Stay on the device and, with iCloud on, sync between your devices through your own iCloud account. LineaMI cannot read them.</dd>
+        <dt>Motion &amp; Fitness</dt>
+        <dd>Only during a guided trip. LineaMI asks the iPhone whether you are in a moving vehicle, a stopped one or walking, to tell when the train leaves and stops even underground, where GPS doesn't reach. Your phone works it out, and nothing is stored or sent.</dd>
         <dt>Calendar</dt>
         <dd>Only if you turn on calendar suggestions. LineaMI reads the title, time and location of upcoming events on the device to tell you when to leave. It doesn't store or send your events; an event's location may be sent to Apple to find its coordinates (see below).</dd>
         <dt>Notifications and Live Activities</dt>
@@ -130,10 +144,14 @@
         <dd>To download and update timetables. The request contains no personal data beyond the technical data of any internet connection (such as your IP address).</dd>
         <dt>Lombardy Region Open Data portal</dt>
         <dd>To download Trenord train timetables. Same conditions as above.</dd>
+        <dt>MobilityDatabase (MobilityData)</dt>
+        <dd>Only when the portals above don't respond, or can't be reached from your country: LineaMI downloads an identical copy of the same timetables from here. Same conditions as the first item.</dd>
         <dt>BikeMi (live open data)</dt>
         <dd>To show how many bikes and free docks stations have. LineaMI downloads the list of all stations and picks the nearby ones on your phone: your location is not sent. You can turn it off in settings.</dd>
         <dt>Italian Ministry of Infrastructure and Transport</dt>
         <dd>For the public list of strikes. Same conditions as above.</dd>
+        <dt>Apple (Weather)</dt>
+        <dd>To know whether it's raining or snowing in Milan, so the route with the least walking can go on top. LineaMI asks Apple for the weather in central Milan, always the same point: your location is not sent. You can turn it off in settings.</dd>
         <dt>Apple (Maps and iCloud)</dt>
         <dd>Address search, the walking route on the map, the name of the area you're in and the maps themselves use Apple's services: the text you search for and the coordinates needed are sent to Apple under Apple's privacy policy. Favourites sync uses iCloud.</dd>
       </dl>
@@ -149,16 +167,19 @@
 
       <h2>Changes and questions</h2>
       <p>If this policy changes, the updated version will be on this page with a new date. For any question, write to Gabriele Vierti, LineaMI's developer: <a href="mailto:gabriele.vierti@gmail.com?subject=LineaMI%20privacy">gabriele.vierti@gmail.com</a>.</p>
+      <p><a href="index.html">← Back to the LineaMI website</a></p>
     </section>
   </div>
-
 
 </main>
 
 <footer>
-  <p>© 2026 Gabriele Vierti · <a href="index.html"><span lang="it">Sito di LineaMI</span><span lang="en">LineaMI website</span></a> · <a href="https://github.com/gabrielevierti">GitHub</a></p>
+  <div class="wrap">
+    <div class="lines" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <p lang="it">LineaMI è un'app indipendente, non affiliata ad ATM, Trenord, BikeMi né al Comune di Milano. <a href="index.html">Sito di LineaMI</a></p>
+    <p lang="en">LineaMI is an independent app, not affiliated with ATM, Trenord, BikeMi or the City of Milan. <a href="index.html">LineaMI website</a></p>
+  </div>
 </footer>
 
-</div>
 </body>
 </html>
